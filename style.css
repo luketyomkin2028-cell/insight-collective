@@ -1,0 +1,238 @@
+/* ==============================
+   Company Website Styles
+   ============================== */
+
+.monsieur-la-doulaise-regular {
+    font-family: "Monsieur La Doulaise", cursive;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.spectral-regular {
+    font-family: "Spectral", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+/* ===== 1. UNIVERSAL ===== */
+* {
+    box-sizing: border-box;
+}
+
+/* ===== 2. TYPE SELECTORS ===== */
+/* tags like body, section, h1, p (Parts 2 and 5) */
+
+p {
+    font-family: "Spectral", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+h1 {
+    color: #1f2a44;
+    font-family: "Monsieur La Doulaise", cursive;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+}
+
+h2 {
+    color: #6b7f73;
+    font-family: "Spectral", serif;
+    font-weight: 750;
+    font-style: normal;
+}
+
+h3 {
+    color: #6b7f73;
+    font-family: "Spectral", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Spectral", serif;
+    text-align: center;
+
+}
+
+thead {
+    background-color: #f8fafc;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+th {
+    padding: 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    color: #475569;
+}
+
+td {
+    padding: 14px 16px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #1e293b;
+    font-size: 0.95rem;
+}
+
+body {
+    background-color: #f4ede0;
+}
+
+a {
+    color: #b8860b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+th,
+td {
+    padding: 12px 16px;
+    border: 3px solid #cbd5e1;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #1e293b;
+    background-color: #f4ede0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+}
+
+
+
+/* ===== 3. CLASS SELECTORS ===== */
+/* start with a dot, like .tagline (Part 3) */
+
+.nav-item {
+    display: inline-block;
+    margin: 0 10px;
+}
+
+.nav-link {
+    text-align: center;
+    color: #f4ede0;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.button {
+    display: inline-block;
+    background-color: darkseagreen;
+    color: #b8860b;
+    text-decoration: none;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+.socrates {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 71%;
+    border-radius: 10px;
+    border: 10px double #333;
+}
+
+.papers {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border-radius: 10px;
+    border: 10px double #333;
+}
+
+.service {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+    border-radius: 10px;
+    border: 10px double #333;
+}
+
+.tablecontainer {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+}
+
+.form-container {
+    max-width: 480px;
+    padding: 24px;
+    background-color: #fbfbfb;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    font-family: "Spectral", serif;
+}
+
+.thinker {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border-radius: 10px;
+    border: 10px double #333;
+    padding: 5px;
+}
+
+/* ===== 4. ID SELECTORS ===== */
+/* start with a hash, like #page-title (Part 4) */
+
+#nav-bar {
+    background-color: #1f2a44;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    border: 3px solid #8fbc8f;
+
+}
+
+#hero {
+    background-color: whitesmoke;
+    color: teal;
+    text-align: center;
+    padding: 20px;
+    margin: 20px;
+    border: 3px solid #333;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 24px;
+    background-color: #f8fafc;
+}
+
+#logo {
+    border-radius: 10px;
+    box-sizing: border-box;
+    display: block;
+    width: 140px;
+    height: auto;
+    max-width: 100%;
+    margin: 0 auto 1.25rem;
+    padding: 4px;
+}

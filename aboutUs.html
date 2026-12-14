@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Monsieur+La+Doulaise&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <section id="nav-bar">
+        <ul>
+            <li class="nav-item"><a href="./index.html" target="_blank" class="nav-link">Homepage</a></li>
+            <li class="nav-item"><a href="./services.html" target="_blank" class="nav-link">Services</a></li>
+            <li class="nav-item"><a href="./aboutUs.html" target="_blank" class="nav-link">About Us</a></li>
+
+        </ul>
+    </section>
+
+    <section>
+        <header>
+            <h1>Insight Collective</h1>
+            <h2>Think Collectively</h2>
+        </header>
+    </section>
+    <img class="thinker" src="https://www.openaccessgovernment.org/wp-content/uploads/2025/03/iStock-1282713996.jpg"
+        alt="the thinker">
+    <hr>
+    <section>
+        <h2>About Us</h2>
+        <p> Insight Collective is an open academic forum dedicated to philosophy and the humanities, where scholars and
+            thinkers of all backgrounds can publish their work and engage in meaningful discourse.
+            <br>
+            <br>
+            We believe the best ideas emerge through conversation, and we're building a community where knowledge is
+            accessible, collaborative, and free.
+        </p>
+        <h3>Our Values</h3>
+        <ul>
+            <li>Innovation</li>
+            <li>Curiosity</li>
+            <li>Academic Integrity</li>
+            <li>Creativity</li>
+        </ul>
+    </section>
+    <section>
+        <h3>Meet the Team</h3>
+        <p><em><strong>Luke Tyomkin [Owner]</strong>:</em>An avid intellectual who enjoys helping people pursue academic
+            interests.</p>
+        <p><em><strong>Foster Lofland [PR Manager]</strong>:</em>As PR manager Foster enjoys running the social media
+            and helping spread publicity and accesible educataion.</p>
+        <p><em><strong>Sebastian Suriano [Treasurer]</strong>:</em> Sebastian manages company funds and helps us
+            properly allocate to new innovations for user benefit.</p>
+        <p><em><strong>Efren Perez [Secretary]</strong>:</em> Oversees the activity of users and monitors publishing and
+            threads.</p>
+    </section>
+    <hr>
+    <section>
+        <h3>Paper Submission</h3>
+        <form class="form-container" action="paperSubmission.html">
+            <label for="author" id="author">Author Name:</label>
+            <input type="text" id="author" name="author" required>
+            <br>
+            <label for="email" id="email">Email Address:</label>
+            <input type="text" id="email" name="email" required>
+            <br>
+            <label for="title" id="title">Paper Title:</label>
+            <input type="text" id="title" name="title" required>
+            <br>
+            <label for="abstract" id="abstract">Abstract</label>
+            <textarea name="absract" id="abstract" rows="3" cols="25" required></textarea>
+            <br>
+            <label for="categories" id="categories">Subject/Category</label>
+            <select id="categories" name="categories" required>
+                <option value="Ethics">Ethics</option>
+                <option value="Metaphysics">Metaphysics</option>
+                <option value="Epistemology">Epistemology</option>
+                <option value="Political Philosophy">Political Philosophy</option>
+                <option value="Aesthetics">Aesthetics</option>
+                <option value="History of Philosophy">History of Philosophy</option>
+                <option value="Interdisciplinary">Interdisciplinary</option>
+                <option value="Other">Other</option>
+            </select>
+            <br>
+            <label for="paper">Paper Body</label>
+            <textarea name="paper" id="paper" rows="3" cols="25" required></textarea>
+            <br>
+            <label for="terms" id="terms">Agree to Terms and Conditions</label>
+            <input type="radio" id="yes" name="terms" value="yes" required>
+            <label for="yes">Yes</label>
+            <input type="radio" id="no" name="terms" value="no">
+            <label for="no">No</label>
+            <hr>
+            <input type="submit" name="submit" id="submit" value="Publish">
+        </form>
+    </section>
+    <section>
+        <footer>
+            <a href="./index.html" target="_blank">Homepage</a> |
+            luke.tyomkin.2028@ndhs.org | Browse Papers | Submit Your Work | <a href="./services.html"
+                target="_blank">Membership Information</a> | Terms of Service | Privacy Policy | Copyright and
+            Liscensing | Accessability | Contact us: support@insighcollective.com | © 2024 Insight Collective. All
+            rights reserved.
+        </footer>
+    </section>
+</body>
+
+</html>
